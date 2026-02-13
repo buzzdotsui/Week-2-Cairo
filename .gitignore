@@ -1,0 +1,18 @@
+# Scarb
+target/
+Scarb.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.sierra
+*.casm
